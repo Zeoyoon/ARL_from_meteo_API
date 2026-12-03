@@ -1,0 +1,20 @@
+# Local build and runtime files
+/build/
+/runs/
+/temp/
+/.venv/
+/.venv312/
+/.eccodes/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Local data access settings
+.env
+.env.*
+!.env.example
+.netrc
+.cdsapirc
+*.pem
+*.key
