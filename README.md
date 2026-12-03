@@ -1,5 +1,7 @@
 # Regional Meteorology to ARL
 
+This package builds on the `hysplit_data2arl` meteorological conversion utilities developed by NOAA's Air Resources Laboratory (ARL). It adds regional data downloads, an automated ARL conversion workflow, and output validation. [Original NOAA `hysplit_data2arl` source code](https://github.com/noaa-oar-arl/hysplit_data2arl) · [Official NOAA HYSPLIT model](https://ready2.arl.noaa.gov/HYSPLIT.php)
+
 This package downloads regional meteorological fields around a UTC overpass and converts them to ARL files for HYSPLIT and STILT. It supports FNL, ERA5, MERRA-2 (`MERRA2`), GEOS-FP (`GEOSFP`), and IFS. The output uses product-specific horizontal grids and vertical levels and covers the preceding 24 hours, with extra records on both ends for time interpolation. The package prepares meteorological inputs for downstream simulations.
 
 ## Setup
